@@ -1,0 +1,84 @@
+.header{
+    background-color: blue;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    font-family: Arial,sans-serif;
+    border-radius: 8px;
+}
+
+.ul li {
+    list-style: none;
+    list-style-type: none;
+    display: inline;
+}
+
+.main{
+    display: grid;
+    grid-template-areas: "satu asidee" "dua asidee" "tiga asidee";
+    flex: 1;
+    padding: 30px;
+    row-gap: 30px;
+    column-gap: 30px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    max-width: 70%;
+    margin: auto;
+    text-align: center;
+    color: white;
+    
+}
+
+
+.container{
+    background-color: gray;
+    grid-area: satu;
+    border-radius: 10px;
+}
+
+.container2{
+    background-color: gray;
+    grid-area: dua;
+    border-radius: 10px;
+}
+
+.container3{
+    background-color: gray;
+    grid-area: tiga;
+    border-radius: 10px;
+}
+
+.asidee{
+    background-color: gray;
+    grid-area: asidee;
+    border-radius: 8px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.asidee-menu{
+    background-color: blue;
+    color: white;
+    margin: 5px;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.3s ease-in-out;
+}
+
+.asidee-menu:hover{
+    background-color: gray;
+}
+
+.footer{
+    background-color: gray;
+    text-align: center;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    margin-top: 20px;
+}
